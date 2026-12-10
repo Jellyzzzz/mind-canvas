@@ -1,0 +1,39 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: mind-canvas-backend
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:mysql://127.0.0.1:3306/mind_canvas}
+    username: ${SPRING_DATASOURCE_USERNAME:mind_canvas_app}
+    password: ${SPRING_DATASOURCE_PASSWORD:}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 10
+      connection-timeout: 5000
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:db/schema.sql
+      continue-on-error: false
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 11MB
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+
+app:
+  image-service:
+    base-url: ${APP_IMAGE_SERVICE_BASE_URL:http://127.0.0.1:8000}
+    connect-timeout-ms: ${APP_IMAGE_SERVICE_CONNECT_TIMEOUT_MS:3000}
+    read-timeout-ms: ${APP_IMAGE_SERVICE_READ_TIMEOUT_MS:30000}
+  file-storage:
+    root: ${APP_FILE_STORAGE_ROOT:}
+
+logging:
+  level:
+    root: INFO
+    com.mindcanvas: INFO

@@ -1,0 +1,3 @@
+# Keep executable scripts usable from Windows and WSL after checkout.
+*.sh text eol=lf
+*.py text eol=lf

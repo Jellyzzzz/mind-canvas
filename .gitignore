@@ -1,0 +1,38 @@
+# Runtime data (artworks and other locally stored files)
+data/
+data-test/
+
+# Python
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Java / Maven
+**/target/
+*.class
+out/
+
+# Logs
+*.log
+logs/
+
+# Local configuration / secrets (never commit credentials)
+.env
+.env.*
+!.env.example
+!.env.*.example
+application-local.yml
+application-local.yaml
+application-local.properties
+application-*-local.properties
+*.local.yml
+*.local.yaml
+*.local.properties
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

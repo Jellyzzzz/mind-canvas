@@ -1,0 +1,8 @@
+# Copy to application-windows-local.properties and supply your project password.
+# The copy is ignored by Git. Load it using scripts/start-backend.ps1 or the
+# shared IDEA run configuration "Mind Canvas Backend (Windows)".
+spring.datasource.url=jdbc:mysql://127.0.0.1:3306/mind_canvas?connectTimeout=5000&socketTimeout=30000&connectionTimeZone=Asia/Shanghai
+spring.datasource.username=mind_canvas_app
+spring.datasource.password=change-me
+app.image-service.base-url=http://127.0.0.1:8000
+app.file-storage.root=D:/mind-canvas/data

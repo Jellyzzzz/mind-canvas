@@ -1,0 +1,13 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Mind Canvas Backend (Windows)" type="Application" factoryName="Application">
+    <module name="mind-canvas-backend" />
+    <option name="MAIN_CLASS_NAME" value="com.mindcanvas.MindCanvasApplication" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <envs>
+      <env name="SPRING_CONFIG_ADDITIONAL_LOCATION" value="file:$PROJECT_DIR$/config/application-windows-local.properties" />
+    </envs>
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
